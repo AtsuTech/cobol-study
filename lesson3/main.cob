@@ -6,15 +6,16 @@
        ENVIRONMENT DIVISION.
        DATA DIVISION.
        WORKING-STORAGE SECTION.
-       01 WK-SUJI   PIC 99.
-       01 WK-SUJI-X REDEFINES WK-SUJI PIC XX.
+       *>    変数を日本語
+       01 数字 PIC 99.
+       01 WK-SUJI-X REDEFINES 数字 PIC XX.
 
        PROCEDURE DIVISION.
            DISPLAY "2桁の数字を入力:" WITH NO ADVANCING.
            ACCEPT WK-SUJI-X.
 
-           IF WK-SUJI IS NUMERIC
-               DISPLAY "入力したのは:" WK-SUJI
+           IF 数字 IS NUMERIC
+               DISPLAY "入力したのは:" 数字
            ELSE
                DISPLAY "数字を入力してください"
            END-IF.
