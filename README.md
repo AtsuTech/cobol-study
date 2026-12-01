@@ -10,10 +10,10 @@ https://gnucobol.sourceforge.io/
 
 コンパイル
 ```
-cobc -x ./hello.cbl
+cobc -x ./main.cob
 ```
 
 実行
 ```
-./hello
+./main
 ```
