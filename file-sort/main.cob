@@ -10,3 +10,5 @@
                    ORGNAIZATION IS LINE SEQUENTIAL
                SELECT 結果ファイル ASSIGN TO 'sort.wak' *>作業領域 
        DATA DIVISION.
+           FILE SECTION.
+           
