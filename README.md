@@ -17,3 +17,8 @@ cobc -x ./main.cob
 ```
 ./main
 ```
+
+
+
+file-sort
+https://www.cobol.co.jp/cobol-nyuumon/zisyo/z024-sortbun/
