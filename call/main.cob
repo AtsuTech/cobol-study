@@ -1,0 +1,8 @@
+       IDENTIFICATION DIVISION. 
+       PROGRAM-ID. main-pg.
+
+       ENVIRONMENT DIVISION.
+       CONFIGURATION SECTION.
+       DATA SECTION.
+           WORKING-STORAGE SECTION.
+           
