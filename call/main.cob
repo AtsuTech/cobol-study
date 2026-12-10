@@ -17,6 +17,7 @@
                MOVE 10 TO WORK-NUM-1.
                MOVE 20 TO WORK-NUM-2.
 
-               CALL "SUB" USING TEST-LINK-DATA.
+               *>　プログラムIDで呼び出し
+               CALL "sub-pg" USING TEST-LINK-DATA.
                DISPLAY "valueは" WORK-RESULT UPON CONSOLE.
            STOP RUN.
