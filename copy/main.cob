@@ -5,7 +5,7 @@
        DATA DIVISION.
        WORKING-STORAGE SECTION.
        *>------------------------------
-       *> コピーするファイルを指定する
+       *> コピーするファイルを指定する(ファイル名)
        *>------------------------------
        COPY IN-MASTER-FILE.
        PROCEDURE DIVISION.
