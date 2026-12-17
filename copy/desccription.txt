@@ -1,2 +1,3 @@
 https://www.cobol.co.jp/cobol-nyuumon/ouyou/o001-copybun/
 
+copy側は、完全なソースでなくていい
