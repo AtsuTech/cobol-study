@@ -5,6 +5,7 @@ GnuCOBOL
 https://gnucobol.sourceforge.io/
 
 
+
 ## 使い方
 .cbl拡張子でcobolプログラムを作る(.cobでも行ける？)
 
