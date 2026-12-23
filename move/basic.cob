@@ -1,11 +1,14 @@
-      IDENTIFICATION DIVISION. 
-      PROGRAM-ID. main.
+       IDENTIFICATION DIVISION. 
+       PROGRAM-ID. BASIC.
 
-      DATA DIVISION.
-           01 TEST-MOVE1 PIC x(3).
+       DATA DIVISION.
+           WORKING-STORAGE SECTION.
+                  01 TEST-MOVE1 PIC x(3).
 
-      PROCEDURE DIVISION.
+       PROCEDURE DIVISION.
            MAIN SECTION.
                MOVE "ABC" TO TEST-MOVE1.
 
-               DISPLAY 
+               DISPLAY TEST-MOVE1 UPON CONSOLE.
+           STOP RUN.
+
